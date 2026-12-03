@@ -319,19 +319,21 @@ off-hours:  [CTFs (CTFTime Team: N0P_FL4Gs), hackathons, climbing, electric guit
 ---
  
 ## `>_ nc -lvnp 4444`
- 
+
 <p align="center">
-  <a href="https://felipebc2.vercel.app/"><b>PORTFOLIO</b></a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/felipebc2/"><b>LINKEDIN</b></a> &nbsp;·&nbsp;
-  <a href="mailto:felipeb.castro02@gmail.com"><b>FELIPEB.CASTRO02@GMAIL.COM</b></a>
+  <a href="https://felipebc2.vercel.app/"><img height="34" src="https://img.shields.io/badge/Portfolio-161B27?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNEQ3Q0ZGIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCI%2BPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMTAiLz48cGF0aCBkPSJNMiAxMmgyME0xMiAyYTE1IDE1IDAgMCAxIDAgMjBNMTIgMmExNSAxNSAwIDAgMCAwIDIwIi8%2BPC9zdmc%2B" alt="Portfolio" /></a>
+  &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/felipebc2/"><img height="34" src="https://img.shields.io/badge/LinkedIn-161B27?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzREN0NGRiI%2BPHBhdGggZD0iTTIwLjQ1IDIwLjQ1aC0zLjU2di01LjU3YzAtMS4zMy0uMDItMy4wNC0xLjg1LTMuMDQtMS44NSAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM1VjloMy40MXYxLjU2aC4wNWMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2djYuMjh6TTUuMzQgNy40M2EyLjA2IDIuMDYgMCAxIDEgMC00LjEzIDIuMDYgMi4wNiAwIDAgMSAwIDQuMTN6TTcuMTIgMjAuNDVIMy41NlY5aDMuNTZ2MTEuNDV6TTIyLjIyIDBIMS43N0MuNzkgMCAwIC43NyAwIDEuNzN2MjAuNTRDMCAyMy4yMy43OSAyNCAxLjc3IDI0aDIwLjQ1Yy45OCAwIDEuNzgtLjc3IDEuNzgtMS43M1YxLjczQzI0IC43NyAyMy4yIDAgMjIuMjIgMHoiLz48L3N2Zz4%3D" alt="LinkedIn" /></a>
+  &nbsp;&nbsp;
+  <a href="mailto:felipeb.castro02@gmail.com"><img height="34" src="https://img.shields.io/badge/Email-161B27?style=for-the-badge&logo=gmail&logoColor=4D7CFF" alt="Email" /></a>
 </p>
- 
-<p align="center">
-  <img src="./assets/footer.svg" width="100%" alt="Let's build something." />
-</p>
- 
- 
+
 <!-- Visitor Badge -->
 <div>
     <img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=Felipebc2.Felipebc2" />
 </div>
+
+<!-- footer -->
+<p align="center">
+  <img src="./assets/footer.svg" width="100%" alt="Let's build something." />
+</p>
