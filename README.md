@@ -1,11 +1,6 @@
 <p align="center">
   <img src="./assets/hi.svg" width="100%" alt="Hi, I'm Felipebc2" />
 </p>
-<div align="center">
-    <a href="https://git.io/typing-svg">
-        <img src="https://readme-typing-svg.demolab.com?font=Geist+Mono&weight=500&size=30&pause=2000&random=true&duration=1500&color=4D7CFF&center=true&vCenter=true&width=600&lines=%F0%9F%9A%80+Always+Learning+%F0%9F%9A%80;%F0%9F%8F%86+Hackathon+Enthusiast+%F0%9F%8F%86;%F0%9F%90%A7+Linux+Daily+Driver+%F0%9F%90%A7;%F0%9F%A4%93+I+use+Arch%2C+btw+%F0%9F%A4%93;%F0%9F%92%BB+Born+to+Build+%F0%9F%92%BB;%F0%9F%90%B3+Ship+It+in+a+Box+%F0%9F%90%B3;%E2%9A%99%EF%B8%8F+Full-Stack+Developer+%E2%9A%99%EF%B8%8F;%F0%9F%8F%97%EF%B8%8F+Architecture+First+%F0%9F%8F%97%EF%B8%8F;%F0%9F%94%8D+Low-Level+Curious+%F0%9F%94%8D;%F0%9F%92%BB+PWN+%C2%B7+REV+%C2%B7+WEB+%26+WEB3+%F0%9F%92%BB;%F0%9F%9A%A9+CTF+Addict+%F0%9F%9A%A9" alt="Typing Text" />
-    </a>
-</div>
 
 <div align="center">
     <p align="center"> <img src="./assets/header.svg" width="100%"/> </p>
@@ -231,10 +226,6 @@
 </p>
 </details>
 </details>
-
-----
-
-### `>_ ./snake --eat-contributions`
  
 <p align="center">
   <picture>
@@ -246,36 +237,19 @@
  
 ---
 
-### `>_ git log --oneline career`
-
 <p align="center">
   <img src="./assets/gitlog.svg" width="100%" alt="Career: Ministry of Education, Full-Stack Developer (06/2026 → now) · Nex AI, Software Architect & Tech Lead (08–11/2026) · Nexara Tech, Web Developer (07–09/2026) · JusBrasil × IDP, Tech Lead, 1st place in innovation (04–06/2026) · Ize Gestão, Data Intern (10–12/2025) · Oficina Consultorias, IT Support Intern (05–10/2025) · IDP, Software Engineering (2023–2027)" />
-</p>
-
----
- 
-### `>_ tail -f /var/log/github.log`
- 
-<p align="center">
-  <img src="./assets/metrics.svg" alt="GitHub metrics for Felipebc2: activity, community, repositories, languages and isometric contributions calendar" />
 </p>
  
 <p align="center">
   <img src="https://github-readme-stats.shion.dev/api?username=Felipebc2&hide_border=true&include_all_commits=true&count_private=true&bg_color=0B0D12&title_color=E6E6E6&icon_color=4D7CFF&text_color=C0C0C0&ring_color=4D7CFF" height="200" alt="Felipebc2 GitHub stats" />
   <img src="https://streak-stats.demolab.com/?user=Felipebc2&hide_border=true&background=0B0D12&ring=4D7CFF&fire=4D7CFF&currStreakLabel=4D7CFF&sideLabels=C0C0C0&currStreakNum=E6E6E6&sideNums=E6E6E6&dates=8A8A8C&stroke=2B2F3A" height="200" alt="Felipebc2 contribution streak" />
 </p>
- 
----
- 
-## `>_ nc -lvnp 4444`
 
 <p align="center">
-  <a href="https://felipebc2.vercel.app/"><img height="34" src="https://img.shields.io/badge/Portfolio-161B27?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNEQ3Q0ZGIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCI%2BPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMTAiLz48cGF0aCBkPSJNMiAxMmgyME0xMiAyYTE1IDE1IDAgMCAxIDAgMjBNMTIgMmExNSAxNSAwIDAgMCAwIDIwIi8%2BPC9zdmc%2B" alt="Portfolio" /></a>
-  &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/felipebc2/"><img height="34" src="https://img.shields.io/badge/LinkedIn-161B27?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzREN0NGRiI%2BPHBhdGggZD0iTTIwLjQ1IDIwLjQ1aC0zLjU2di01LjU3YzAtMS4zMy0uMDItMy4wNC0xLjg1LTMuMDQtMS44NSAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM1VjloMy40MXYxLjU2aC4wNWMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2djYuMjh6TTUuMzQgNy40M2EyLjA2IDIuMDYgMCAxIDEgMC00LjEzIDIuMDYgMi4wNiAwIDAgMSAwIDQuMTN6TTcuMTIgMjAuNDVIMy41NlY5aDMuNTZ2MTEuNDV6TTIyLjIyIDBIMS43N0MuNzkgMCAwIC43NyAwIDEuNzN2MjAuNTRDMCAyMy4yMy43OSAyNCAxLjc3IDI0aDIwLjQ1Yy45OCAwIDEuNzgtLjc3IDEuNzgtMS43M1YxLjczQzI0IC43NyAyMy4yIDAgMjIuMjIgMHoiLz48L3N2Zz4%3D" alt="LinkedIn" /></a>
-  &nbsp;&nbsp;
-  <a href="mailto:felipeb.castro02@gmail.com"><img height="34" src="https://img.shields.io/badge/Email-161B27?style=for-the-badge&logo=gmail&logoColor=4D7CFF" alt="Email" /></a>
+  <img src="./assets/metrics.svg" alt="GitHub metrics for Felipebc2: activity, community, repositories, languages and isometric contributions calendar" />
 </p>
+ 
 
 ---
  
@@ -310,6 +284,14 @@
 
 <p align="center">
   <sub>🎓 Coursework from every semester of college lives in <a href="https://github.com/College-IDP"><b>College-IDP</b></a> - algorithms, data structures, OOP, databases, machine learning, big data and operating systems.</sub>
+</p>
+
+<p align="center">
+  <a href="https://felipebc2.vercel.app/"><img height="34" src="https://img.shields.io/badge/Portfolio-161B27?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNEQ3Q0ZGIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCI%2BPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMTAiLz48cGF0aCBkPSJNMiAxMmgyME0xMiAyYTE1IDE1IDAgMCAxIDAgMjBNMTIgMmExNSAxNSAwIDAgMCAwIDIwIi8%2BPC9zdmc%2B" alt="Portfolio" /></a>
+  &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/felipebc2/"><img height="34" src="https://img.shields.io/badge/LinkedIn-161B27?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzREN0NGRiI%2BPHBhdGggZD0iTTIwLjQ1IDIwLjQ1aC0zLjU2di01LjU3YzAtMS4zMy0uMDItMy4wNC0xLjg1LTMuMDQtMS44NSAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM1VjloMy40MXYxLjU2aC4wNWMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2djYuMjh6TTUuMzQgNy40M2EyLjA2IDIuMDYgMCAxIDEgMC00LjEzIDIuMDYgMi4wNiAwIDAgMSAwIDQuMTN6TTcuMTIgMjAuNDVIMy41NlY5aDMuNTZ2MTEuNDV6TTIyLjIyIDBIMS43N0MuNzkgMCAwIC43NyAwIDEuNzN2MjAuNTRDMCAyMy4yMy43OSAyNCAxLjc3IDI0aDIwLjQ1Yy45OCAwIDEuNzgtLjc3IDEuNzgtMS43M1YxLjczQzI0IC43NyAyMy4yIDAgMjIuMjIgMHoiLz48L3N2Zz4%3D" alt="LinkedIn" /></a>
+  &nbsp;&nbsp;
+  <a href="mailto:felipeb.castro02@gmail.com"><img height="34" src="https://img.shields.io/badge/Email-161B27?style=for-the-badge&logo=gmail&logoColor=4D7CFF" alt="Email" /></a>
 </p>
 
 <!-- Visitor Badge -->
