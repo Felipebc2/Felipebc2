@@ -268,9 +268,20 @@ off-hours:  [CTFs (CTFTime Team: N0P_FL4Gs), hackathons, climbing, electric guit
   <sub>🎓 Coursework from every semester of college lives in <a href="https://github.com/College-IDP"><b>College-IDP</b></a> - algorithms, data structures, OOP, databases, machine learning, big data and operating systems.</sub>
 </p>
 
+----
+
+### `>_ git log --oneline career`
+
+<p align="center">
+  <img src="./assets/career.svg" width="100%" alt="Career timeline: MEC full-stack developer (06/2026 → now) · Nex AI software architect & tech lead (08–11/2026) · Nexara Tech web developer (07–09/2026) · JusBrasil × IDP Sprint tech lead, 1st place in innovation (04–06/2026) · Ize data intern (10–12/2025) · Oficina IT support intern (05–10/2025) · IDP B.Eng. Software Engineering (2023–2027)" />
+</p>
+
+<!-- Visitor Badge -->
 <div>
     <img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=Felipebc2.Felipebc2" />
 </div>
+
+
 
 <!-- Antigo -->
 <img width="1400" height="350" alt="1724249579299" src="https://github.com/user-attachments/assets/17952e94-ccac-4fb1-ac74-644bed8663ed" />
