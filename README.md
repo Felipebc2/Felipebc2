@@ -335,5 +335,5 @@ off-hours:  [CTFs (CTFTime Team: N0P_FL4Gs), hackathons, climbing, electric guit
 
 <!-- footer -->
 <p align="center">
-  <img src="./assets/footer.svg" width="100%" alt="Let's build something." />
+  <img src="./assets/NewFooter.svg" width="100%" alt="Let's build something." />
 </p>
