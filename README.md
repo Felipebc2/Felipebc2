@@ -1,3 +1,8 @@
+<!-- Visitor Badge -->
+<div>
+    <img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=Felipebc2.Felipebc2" />
+</div>
+
 <p align="center">
   <img src="./assets/hi.svg" width="100%" alt="Hi, I'm Felipebc2" />
 </p>
@@ -293,11 +298,6 @@
   &nbsp;&nbsp;
   <a href="mailto:felipeb.castro02@gmail.com"><img height="34" src="https://img.shields.io/badge/Email-161B27?style=for-the-badge&logo=gmail&logoColor=4D7CFF" alt="Email" /></a>
 </p>
-
-<!-- Visitor Badge -->
-<div>
-    <img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=Felipebc2.Felipebc2" />
-</div>
 
 <!-- footer -->
 <p align="center">
