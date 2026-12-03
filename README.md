@@ -276,6 +276,36 @@ off-hours:  [CTFs (CTFTime Team: N0P_FL4Gs), hackathons, climbing, electric guit
   <img src="./assets/gitlog.svg" width="100%" alt="Career: Ministry of Education, Full-Stack Developer (06/2026 → now) · Nex AI, Software Architect & Tech Lead (08–11/2026) · Nexara Tech, Web Developer (07–09/2026) · JusBrasil × IDP, Tech Lead, 1st place in innovation (04–06/2026) · Ize Gestão, Data Intern (10–12/2025) · Oficina Consultorias, IT Support Intern (05–10/2025) · IDP, Software Engineering (2023–2027)" />
 </p>
 
+---
+ 
+### `>_ cat ~/podium.log`
+ 
+```log
+2026-11  1st in Brazil, 3rd LATAM  Centinela Digital I CTF · ~400 players · rev, pwn
+2026-11  2nd place                 III CTF IDP · team nop · 53/54 challenges in 24h
+2026-11  7th of 801                CyberZerk CTF 2026 (France) · solo
+2026-10  4th place                 Ekoparty CTF 2026, Main CTF · team nop · web3, 2 first bloods
+2026-06  1st in innovation         JusBrasil × IDP Sprint
+2025-08  1st place                 Brasília+IT Robotics · Factory Floor
+2025-06  1st place                 IDP Hackathon, 5th edition · AI against food waste
+2024-07  selected                  IDP GO Silicon Valley · Google, Meta, Microsoft, Uber
+```
+
+---
+ 
+### `>_ tail -f /var/log/github.log`
+ 
+<p align="center">
+  <img src="./assets/metrics.svg" alt="GitHub metrics for Felipebc2: activity, community, repositories, languages and isometric contributions calendar" />
+</p>
+ 
+<p align="center">
+  <img src="https://github-readme-stats.shion.dev/api?username=Felipebc2&hide_border=true&include_all_commits=true&count_private=true&bg_color=0B0D12&title_color=E6E6E6&icon_color=4D7CFF&text_color=C0C0C0&ring_color=4D7CFF" height="150" alt="Felipebc2 GitHub stats" />
+  <img src="https://streak-stats.demolab.com/?user=Felipebc2&hide_border=true&background=0B0D12&ring=4D7CFF&fire=4D7CFF&currStreakLabel=4D7CFF&sideLabels=C0C0C0&currStreakNum=E6E6E6&sideNums=E6E6E6&dates=8A8A8C&stroke=2B2F3A" height="150" alt="Felipebc2 contribution streak" />
+</p>
+ 
+---
+ 
 <!-- Visitor Badge -->
 <div>
     <img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=Felipebc2.Felipebc2" />
