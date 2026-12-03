@@ -51,7 +51,7 @@
     .f1 { animation: float 6s ease-in-out infinite; }
     .f2 { animation: float 6s ease-in-out -2s infinite; }
     .f3 { animation: float 6s ease-in-out -4s infinite; }
-    .ring { transform-origin: 960px 150px; animation: spin 40s linear infinite; }
+    .ring { transform-origin: 960px 175px; animation: spin 40s linear infinite; }
     .fade { opacity: 0; animation: fadein 0.8s ease-out 0.4s forwards; }
     @keyframes blink { 0%,100% { opacity: 1 } 50% { opacity: 0 } }
     @keyframes pulse { 0%,100% { opacity: 1 } 50% { opacity: 0.35 } }
@@ -88,17 +88,17 @@
   </g>
 
   <!-- right panel -->
-  <circle cx="960" cy="150" r="140" fill="url(#glow)"/>
+  <circle cx="960" cy="175" r="140" fill="url(#glow)"/>
   <g class="ring">
-    <circle cx="960" cy="150" r="96" fill="none" stroke="#EC4899" stroke-opacity="0.35" stroke-dasharray="4 10"/>
+    <circle cx="960" cy="175" r="96" fill="none" stroke="#EC4899" stroke-opacity="0.35" stroke-dasharray="4 10"/>
   </g>
-  <g class="f1"><circle cx="905" cy="120" r="20" fill="url(#circGrad)"/></g>
-  <g class="f2"><rect x="942" y="100" width="36" height="36" rx="3" fill="url(#sqGrad)"/></g>
-  <g class="f3"><path d="M1000 100 L1032 120 L1000 140 Z" fill="#F97316"/></g>
+  <g class="f1"><circle cx="905" cy="152" r="20" fill="url(#circGrad)"/></g>
+  <g class="f2"><rect x="942" y="134" width="36" height="36" rx="3" fill="url(#sqGrad)"/></g>
+  <g class="f3"><path d="M1000 132 L1032 152 L1000 172 Z" fill="#F97316"/></g>
 
   <g class="fade">
-    <text x="960" y="215" text-anchor="middle" class="sans" font-size="38" font-weight="800" fill="url(#nameGrad)">Felipe B. Castro</text>
-    <text x="960" y="245" text-anchor="middle" class="mono g" style="font-size:12px; letter-spacing:3px">BUILD · SHIP · AUTOMATE · BREAK</text>
-    <text x="960" y="285" text-anchor="middle" class="mono" style="font-size:13px" fill="#C9D1D9">Software Engineering @ IDP · Brasília</text>
+    <text x="960" y="228" text-anchor="middle" class="sans" font-size="38" font-weight="800" fill="#E6EDF3">Felipe B. Castro</text>
+    <text x="960" y="256" text-anchor="middle" class="mono g" style="font-size:12px; letter-spacing:3px">BUILD · SHIP · AUTOMATE · BREAK</text>
+    <text x="960" y="292" text-anchor="middle" class="mono" style="font-size:13px" fill="#C9D1D9">Software Engineering @ IDP · Brasília</text>
   </g>
 </svg>
