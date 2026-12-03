@@ -242,8 +242,8 @@
 </p>
  
 <p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=Felipebc2&hide_border=true&include_all_commits=true&count_private=true&bg_color=0B0D12&title_color=E6E6E6&icon_color=4D7CFF&text_color=C0C0C0&ring_color=4D7CFF" height="180" alt="Felipebc2 GitHub stats" />
-  <img src="https://streak-stats.demolab.com/?user=Felipebc2&hide_border=true&background=0B0D12&ring=4D7CFF&fire=4D7CFF&currStreakLabel=4D7CFF&sideLabels=C0C0C0&currStreakNum=E6E6E6&sideNums=E6E6E6&dates=8A8A8C&stroke=2B2F3A" height="180" alt="Felipebc2 contribution streak" />
+  <img src="https://github-readme-stats.shion.dev/api?username=Felipebc2&hide_border=true&include_all_commits=true&count_private=true&bg_color=0B0D12&title_color=E6E6E6&icon_color=4D7CFF&text_color=C0C0C0&ring_color=4D7CFF" height="170" alt="Felipebc2 GitHub stats" />
+  <img src="https://streak-stats.demolab.com/?user=Felipebc2&hide_border=true&background=0B0D12&ring=4D7CFF&fire=4D7CFF&currStreakLabel=4D7CFF&sideLabels=C0C0C0&currStreakNum=E6E6E6&sideNums=E6E6E6&dates=8A8A8C&stroke=2B2F3A" height="170" alt="Felipebc2 contribution streak" />
 </p>
 
 <p align="center">
