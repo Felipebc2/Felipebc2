@@ -273,7 +273,7 @@ off-hours:  [CTFs (CTFTime Team: N0P_FL4Gs), hackathons, climbing, electric guit
 ### `>_ git log --oneline career`
 
 <p align="center">
-  <img src="./assets/career.svg" width="100%" alt="Career: Ministry of Education, Full-Stack Developer (06/2026 → now) · Nex AI, Software Architect & Tech Lead (08–11/2026) · Nexara Tech, Web Developer (07–09/2026) · JusBrasil × IDP, Tech Lead, 1st place in innovation (04–06/2026) · Ize Gestão, Data Intern (10–12/2025) · Oficina Consultorias, IT Support Intern (05–10/2025) · IDP, Software Engineering (2023–2027)" />
+  <img src="./assets/gitlog.svg" width="100%" alt="Career: Ministry of Education, Full-Stack Developer (06/2026 → now) · Nex AI, Software Architect & Tech Lead (08–11/2026) · Nexara Tech, Web Developer (07–09/2026) · JusBrasil × IDP, Tech Lead, 1st place in innovation (04–06/2026) · Ize Gestão, Data Intern (10–12/2025) · Oficina Consultorias, IT Support Intern (05–10/2025) · IDP, Software Engineering (2023–2027)" />
 </p>
 
 <!-- Visitor Badge -->
